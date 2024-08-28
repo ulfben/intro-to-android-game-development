@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">LifecycleDemo</string>
+    <string name="myButtonText">Start Activity B</string>
+    <string name="clickbutton_label">I\'ve been touched %1$d times.</string>
+    <string name="activity_b">Activity B</string>
+</resources>

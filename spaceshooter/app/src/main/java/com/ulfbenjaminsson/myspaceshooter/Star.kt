@@ -5,7 +5,7 @@ import android.graphics.Color
 import android.graphics.Paint
 
 class Star : Entity() {
-    val radius = 3f;
+    val radius = 3f
     init{
         x = RNG.nextInt(STAGE_WIDTH).toFloat()
         y = RNG.nextInt(STAGE_HEIGHT).toFloat()

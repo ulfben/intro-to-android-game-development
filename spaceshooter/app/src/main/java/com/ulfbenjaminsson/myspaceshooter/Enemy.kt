@@ -5,8 +5,6 @@ import android.graphics.BitmapFactory
 import android.graphics.Canvas
 import android.graphics.Matrix
 import android.graphics.Paint
-import androidx.core.math.MathUtils.clamp
-import kotlin.math.absoluteValue
 
 class Enemy(game: Game) : Entity() {
     private val bitmap : Bitmap
@@ -24,6 +22,11 @@ class Enemy(game: Game) : Entity() {
         bitmap = createScaledBitmap(game, id)
         width = bitmap.width.toFloat()
         height = bitmap.height.toFloat()
+        respawn()
+    }
+
+    override fun onCollision(that: Entity) {
+        super.onCollision(that)
         respawn()
     }
 

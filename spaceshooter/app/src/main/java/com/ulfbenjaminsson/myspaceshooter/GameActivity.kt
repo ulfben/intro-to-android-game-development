@@ -26,7 +26,7 @@ class GameActivity : AppCompatActivity() {
     }
 
     override fun onDestroy() {
-        game.onDestroy();
+        game.onDestroy()
         super.onDestroy()
     }
 }

@@ -16,7 +16,7 @@ class Game(context: Context) : SurfaceView(context), Runnable, SurfaceHolder.Cal
     private val tag = "Game"
     private lateinit var gameThread : Thread
     @Volatile var isRunning : Boolean = false
-
+    private val level: LevelManager = LevelManager(TestLevel())
     init{
         holder?.addCallback(this)
         holder?.setFixedSize(STAGE_WIDTH, STAGE_HEIGHT)
@@ -37,6 +37,7 @@ class Game(context: Context) : SurfaceView(context), Runnable, SurfaceHolder.Cal
     }
 
     private fun update() {
+        level.update(0.1f) //TODO: calculate delta time
     }
 
     fun onPause() {

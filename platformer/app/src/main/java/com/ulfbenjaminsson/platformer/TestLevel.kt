@@ -9,7 +9,9 @@ class TestLevel: LevelData() {
         tileToBitmap[4] = "ground_right"
 
         tiles = arrayOf(
-            intArrayOf(2,3,4,0,1)
+            intArrayOf(2,0,1,0,4),
+            intArrayOf(2,3,3,3,4),
+            intArrayOf(2,3,3,3,4)
         )
     }
 }

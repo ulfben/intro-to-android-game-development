@@ -2,6 +2,7 @@ package com.ulfbenjaminsson.platformer
 
 import android.content.Context
 import android.graphics.Color
+import android.graphics.Paint
 import android.os.SystemClock.uptimeMillis
 import android.util.Log
 import android.view.SurfaceHolder
@@ -11,16 +12,20 @@ import kotlin.random.Random
 const val STAGE_WIDTH = 1280
 const val STAGE_HEIGHT = 672
 var RNG = Random(uptimeMillis())
+const val pixelsPerMeter = 100
+lateinit var engine : Game
 
 class Game(context: Context) : SurfaceView(context), Runnable, SurfaceHolder.Callback {
     private val tag = "Game"
-    private lateinit var gameThread : Thread
-    @Volatile var isRunning : Boolean = false
-    private val level: LevelManager = LevelManager(TestLevel())
     init{
+        engine = this
         holder?.addCallback(this)
         holder?.setFixedSize(STAGE_WIDTH, STAGE_HEIGHT)
     }
+
+    private lateinit var gameThread : Thread
+    @Volatile var isRunning : Boolean = false
+    private val level: LevelManager = LevelManager(TestLevel())
 
     override fun run() {
         Log.d(tag, "run()")
@@ -30,9 +35,18 @@ class Game(context: Context) : SurfaceView(context), Runnable, SurfaceHolder.Cal
         }
     }
 
+    fun worldToScreenX(worldDistance:Float) = (worldDistance * pixelsPerMeter).toInt()
+    fun worldToScreenY(worldDistance:Float) = (worldDistance * pixelsPerMeter).toInt()
+    fun screenToWorldX(pixelDistance: Float) = pixelDistance / pixelsPerMeter
+    fun screenToWorldY(pixelDistance: Float) = pixelDistance / pixelsPerMeter
+
     private fun render() {
         val canvas = holder?.lockCanvas() ?: return
         canvas.drawColor(Color.BLUE)
+        val paint = Paint()
+
+        level.entities.forEach { it.render(canvas, paint) }
+
         holder.unlockCanvasAndPost(canvas)
     }
 

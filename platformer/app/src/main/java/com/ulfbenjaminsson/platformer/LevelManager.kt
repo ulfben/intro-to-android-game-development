@@ -1,7 +1,7 @@
 package com.ulfbenjaminsson.platformer
 
 class LevelManager(data: LevelData) {
-    private val entities = ArrayList<Entity>()
+    val entities = ArrayList<Entity>()
     private val entitiesToAdd = ArrayList<Entity>()
     private val entitiesToRemove = ArrayList<Entity>()
 
@@ -45,10 +45,11 @@ class LevelManager(data: LevelData) {
     }
 
     private fun createEntity(spriteName: String, x: Float, y: Float) {
-        val entity: Entity = when (spriteName) {
+        val entity: Entity = StaticEntity(spriteName, x, y)
+            /*when (spriteName) {
             PLAYER -> //player type
             else -> //some static entity
-        }
+        }*/
         addEntity(entity)
     }
 }

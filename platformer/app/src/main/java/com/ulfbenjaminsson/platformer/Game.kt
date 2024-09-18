@@ -9,10 +9,8 @@ import android.view.SurfaceHolder
 import android.view.SurfaceView
 import kotlin.random.Random
 
-const val STAGE_WIDTH = 1280
-const val STAGE_HEIGHT = 672
 var RNG = Random(uptimeMillis())
-const val pixelsPerMeter = 100
+const val pixelsPerMeter = 50
 lateinit var engine : Game
 
 class Game(context: Context) : SurfaceView(context), Runnable, SurfaceHolder.Callback {
@@ -20,7 +18,7 @@ class Game(context: Context) : SurfaceView(context), Runnable, SurfaceHolder.Cal
     init{
         engine = this
         holder?.addCallback(this)
-        holder?.setFixedSize(STAGE_WIDTH, STAGE_HEIGHT)
+        holder?.setFixedSize(screenWidth()/2, screenHeight()/2)
     }
 
     private lateinit var gameThread : Thread
@@ -39,6 +37,8 @@ class Game(context: Context) : SurfaceView(context), Runnable, SurfaceHolder.Cal
     fun worldToScreenY(worldDistance:Float) = (worldDistance * pixelsPerMeter).toInt()
     fun screenToWorldX(pixelDistance: Float) = pixelDistance / pixelsPerMeter
     fun screenToWorldY(pixelDistance: Float) = pixelDistance / pixelsPerMeter
+    fun screenWidth() = context.resources.displayMetrics.widthPixels
+    fun screenHeight() = context.resources.displayMetrics.heightPixels
 
     private fun render() {
         val canvas = holder?.lockCanvas() ?: return
@@ -66,15 +66,16 @@ class Game(context: Context) : SurfaceView(context), Runnable, SurfaceHolder.Cal
         Log.d(tag, "onDestroy()")
     }
 
-    override fun surfaceCreated(p0: SurfaceHolder) {
+    override fun surfaceCreated(holder: SurfaceHolder) {
         Log.d(tag, "surfaceCreated()")
         isRunning = true
         gameThread = Thread(this)
         gameThread.start()
     }
 
-    override fun surfaceChanged(p0: SurfaceHolder, format: Int, width: Int, height: Int) {
+    override fun surfaceChanged(holder: SurfaceHolder, format: Int, width: Int, height: Int) {
         Log.d(tag, "surfaceChanged(width:$width, height:$height)")
+        Log.d(tag, "screen width: ${screenWidth()}, screen height: ${screenHeight()}")
     }
 
     override fun surfaceDestroyed(p0: SurfaceHolder) {

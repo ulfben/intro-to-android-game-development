@@ -5,9 +5,11 @@ import android.content.Context
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
+import android.os.Build
 import android.os.SystemClock.uptimeMillis
 import android.util.Log
 import android.view.MotionEvent
+import android.view.Surface
 import android.view.SurfaceHolder
 import android.view.SurfaceView
 import kotlin.math.round
@@ -20,7 +22,7 @@ const val STAR_COUNT = 50
 const val ENEMY_COUNT = 8
 const val PREFS = "com.ulfbenjaminsson.myspaceshooter"
 const val LONGEST_DIST = "longest_distance"
-
+const val targetFPS = 60f
 class Game(context: Context) : SurfaceView(context), Runnable, SurfaceHolder.Callback {
     private val tag = "Game"
     private val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
@@ -162,8 +164,11 @@ class Game(context: Context) : SurfaceView(context), Runnable, SurfaceHolder.Cal
         jukebox.destroy()
     }
 
-    override fun surfaceCreated(p0: SurfaceHolder) {
+    override fun surfaceCreated(holder: SurfaceHolder) {
         Log.d(tag, "surfaceCreated()")
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+            holder.surface.setFrameRate(targetFPS, Surface.FRAME_RATE_COMPATIBILITY_DEFAULT)
+        }
         isRunning = true
         gameThread = Thread(this)
         gameThread.start()

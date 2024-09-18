@@ -11,12 +11,6 @@ class GameActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         Log.d(tag, "Game Activity was launched")
-
-        val targetFPS = 60.0f
-        val layoutParams = window.attributes
-        layoutParams.preferredRefreshRate = targetFPS
-        window.attributes = layoutParams
-
         game = Game(this)
         setContentView(game)
     }

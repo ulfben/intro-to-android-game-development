@@ -2,7 +2,9 @@ package com.ulfbenjaminsson.platformer
 
 import android.content.Context
 import android.graphics.Color
+import android.graphics.Matrix
 import android.graphics.Paint
+import android.graphics.PointF
 import android.os.SystemClock.uptimeMillis
 import android.util.Log
 import android.view.SurfaceHolder
@@ -10,7 +12,6 @@ import android.view.SurfaceView
 import kotlin.random.Random
 
 var RNG = Random(uptimeMillis())
-const val pixelsPerMeter = 50
 lateinit var engine : Game
 
 class Game(context: Context) : SurfaceView(context), Runnable, SurfaceHolder.Callback {
@@ -18,25 +19,27 @@ class Game(context: Context) : SurfaceView(context), Runnable, SurfaceHolder.Cal
     init{
         engine = this
         holder?.addCallback(this)
-        holder?.setFixedSize(screenWidth()/2, screenHeight()/2)
+        holder?.setFixedSize(screenWidth(), screenHeight())
     }
 
     private lateinit var gameThread : Thread
     @Volatile var isRunning : Boolean = false
+
+    private val camera = Viewport(screenWidth(), screenHeight(), 0.0f, 2.0f)
     private val level: LevelManager = LevelManager(TestLevel())
 
     override fun run() {
         Log.d(tag, "run()")
         while(isRunning){
+            //calculate the delta time
+            //update all entitites, passing in dt
+            //handle input
             update()
             render()
         }
     }
-
-    fun worldToScreenX(worldDistance:Float) = (worldDistance * pixelsPerMeter).toInt()
-    fun worldToScreenY(worldDistance:Float) = (worldDistance * pixelsPerMeter).toInt()
-    fun screenToWorldX(pixelDistance: Float) = pixelDistance / pixelsPerMeter
-    fun screenToWorldY(pixelDistance: Float) = pixelDistance / pixelsPerMeter
+    fun worldToScreenX(worldDistance:Float) = camera.worldToScreenX(worldDistance)
+    fun worldToScreenY(worldDistance:Float) = camera.worldToScreenY(worldDistance)
     fun screenWidth() = context.resources.displayMetrics.widthPixels
     fun screenHeight() = context.resources.displayMetrics.heightPixels
 
@@ -44,14 +47,28 @@ class Game(context: Context) : SurfaceView(context), Runnable, SurfaceHolder.Cal
         val canvas = holder?.lockCanvas() ?: return
         canvas.drawColor(Color.BLUE)
         val paint = Paint()
+        var transform = Matrix()
+        var position = PointF()
+        camera.lookAt(2.5f, 0.5f)
 
-        level.entities.forEach { it.render(canvas, paint) }
+        val visible = buildVisibleSet()
+        visible.forEach{
+            transform.reset()
+            position = camera.worldToScreen(it)
+            transform.postTranslate(position.x, position.y)
+            it.render(canvas, transform, paint)
+        }
 
         holder.unlockCanvasAndPost(canvas)
     }
 
+    private fun buildVisibleSet() : List<Entity>{
+        return level.entities.filter {  camera.inView(it) }
+    }
+
     private fun update() {
         level.update(0.1f) //TODO: calculate delta time
+
     }
 
     fun onPause() {

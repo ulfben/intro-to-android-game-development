@@ -51,7 +51,7 @@ class LevelManager(data: LevelData) {
                 val tileId = row[x]
                 if(tileId != NO_TILE){
                     val spriteName = data.getSpriteName(tileId)
-                    createEntity(spriteName, x.toFloat(), y.toFloat());
+                    createEntity(spriteName, x.toFloat(), y.toFloat())
                 }
             }
         }

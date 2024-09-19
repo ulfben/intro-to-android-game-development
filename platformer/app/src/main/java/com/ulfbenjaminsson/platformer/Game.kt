@@ -55,7 +55,7 @@ class Game(context: Context) : SurfaceView(context), Runnable, SurfaceHolder.Cal
         val canvas = holder?.lockCanvas() ?: return
         canvas.drawColor(Color.BLUE)
         val paint = Paint()
-        var transform = Matrix()
+        val transform = Matrix()
         var position: PointF
         val visible = buildVisibleSet()
         visible.forEach{

@@ -16,7 +16,7 @@ class DynamicEntity(spriteName: String, x: Float, y: Float) : StaticEntity(sprit
     }
 
     override fun onCollision(that: Entity) {
-        var overlap = getOverlap(this, that)
+        val overlap = getOverlap(this, that)
         if (overlap == null) {
             return
         }
@@ -33,7 +33,7 @@ class DynamicEntity(spriteName: String, x: Float, y: Float) : StaticEntity(sprit
     private fun moveVertically(dt: Float) {
         velY += GRAVITY * dt
         val deltaY = clamp(velY * dt, -MAX_DELTA, MAX_DELTA)
-        y += deltaY;
+        y += deltaY
         if (top > engine.levelHeight()) {
             bottom = 1f
         }
@@ -41,6 +41,6 @@ class DynamicEntity(spriteName: String, x: Float, y: Float) : StaticEntity(sprit
 
     private fun moveHorizontally(dt: Float) {
         val deltaX = clamp(velX * dt, -MAX_DELTA, MAX_DELTA)
-        x += deltaX;
+        x += deltaX
     }
 }

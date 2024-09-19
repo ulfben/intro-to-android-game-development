@@ -10,14 +10,16 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.WindowCompat
 
 class MainActivity : AppCompatActivity() {
-    private  val tag = "GameActivity"
-    lateinit var game : Game
+    private val tag = "GameActivity"
+    private lateinit var game: Game
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         Log.d(tag, "Game Activity was launched")
-        game = Game(this)
-        setContentView(game)
+        setContentView(R.layout.activity_main)
+        game = findViewById<Game>(R.id.game)
+        val input = TouchController(findViewById(R.id.touch_controller))
+        game.setControls(input)
     }
 
     override fun onPause() {

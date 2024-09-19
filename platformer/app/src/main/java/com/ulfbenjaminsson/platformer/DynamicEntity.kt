@@ -29,9 +29,7 @@ open class DynamicEntity(spriteName: String, x: Float, y: Float) : StaticEntity(
         if (overlap.y != 0f) {
             y += overlap.y
             velY = 0f
-            if (overlap.y < 0) {
-                isOnGround = true
-            }
+            isOnGround = (overlap.y < 0) //we hit our feet
         }
     }
 

@@ -15,6 +15,8 @@ import kotlin.random.Random
 var RNG = Random(uptimeMillis())
 lateinit var engine : Game
 const val NANOS_TO_SECOND = 1.0f / 1000000000.0f
+const val METERS_TO_SHOW_X = 8f
+const val METERS_TO_SHOW_Y = 0f //will be calculated by the camera
 
 class Game(context: Context, attrs: AttributeSet? = null) : SurfaceView(context, attrs), Runnable,
     SurfaceHolder.Callback {
@@ -28,7 +30,7 @@ class Game(context: Context, attrs: AttributeSet? = null) : SurfaceView(context,
     private lateinit var gameThread : Thread
     @Volatile var isRunning : Boolean = false
     var inputs = InputManager() // a valid null-controller
-    private val camera = Viewport(screenWidth(), screenHeight(), 0.0f, 8.0f)
+    private val camera = Viewport(screenWidth(), screenHeight(), METERS_TO_SHOW_X, METERS_TO_SHOW_Y)
     private val level: LevelManager = LevelManager(TestLevel())
     fun worldToScreenX(worldDistance: Float) = camera.worldToScreenX(worldDistance)
     fun worldToScreenY(worldDistance: Float) = camera.worldToScreenY(worldDistance)

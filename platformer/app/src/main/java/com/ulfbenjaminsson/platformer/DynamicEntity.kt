@@ -34,7 +34,7 @@ open class DynamicEntity(spriteName: String, x: Float, y: Float) : StaticEntity(
     }
 
     private fun moveVertically(dt: Float) {
-        if (!isOnGround) {
+        if(!isOnGround) {
             velY += GRAVITY * dt
         }
         val deltaY = clamp(velY * dt, -MAX_DELTA, MAX_DELTA)

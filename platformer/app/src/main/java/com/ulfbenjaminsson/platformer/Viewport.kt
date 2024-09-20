@@ -1,6 +1,7 @@
 package com.ulfbenjaminsson.platformer
 
 import android.graphics.PointF
+import kotlin.math.round
 
 class Viewport(
     val screenWidth: Int,
@@ -46,7 +47,7 @@ class Viewport(
     fun worldToScreen(worldPosX: Float, worldPosY: Float): PointF {
         val screenX = screenCenterX - (centerX - worldPosX) * pixelsPerMeterX
         val screenY = screenCenterY - (centerY - worldPosY) * pixelsPerMeterY
-        return PointF(screenX, screenY)
+        return PointF(round(screenX), round(screenY))
     }
 
     // Overloads for convenience

@@ -44,7 +44,7 @@ Let's start with creating a new **gamepad.xml** layout:
 ```
 
 Don't forget to define `keypad_size`. I chose 48dp, and have created four buttons.
-![gamepad_version1.png](img/gamepad_version1.png) <!-- missing image: gamepad_version1.png -->
+![gamepad_version1.png](img/gamepad_version1.png)
 I'm thinking: rotation left, rotation right, one button to shoot and one to accelerate. But it isn't super clear! We can add some graphics to the buttons!
 
 I'll [download some icons from Google's archive](https://material.io/tools/icons/?style=baseline) of vector graphics. Grab the SVGs versions (a vector art format) and then import them with Android Studio by selecting New -> Vector Asset:

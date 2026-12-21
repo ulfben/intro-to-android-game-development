@@ -232,8 +232,8 @@ for (a in _asteroids) {
 }
 ```
 
-![Projectiles03.gif](img/Projectiles03.gif) <!-- missing image: Projectiles03.gif -->
-![Projectiles04.gif](img/Projectiles04.gif) <!-- missing image: Projectiles04.gif -->
+![Projectiles03.gif](img/Projectiles03.gif)
+![Projectiles04.gif](img/Projectiles04.gif)
 The logic works and is consistent independent of the player orientation. But the bounding circle is wider that the ship so anything come from the side registers a collision too early.
 
 ![collision04.gif](img/collision04.gif)

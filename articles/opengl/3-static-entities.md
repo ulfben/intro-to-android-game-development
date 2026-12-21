@@ -59,7 +59,7 @@ class Game(ctx: Context, attrs: AttributeSet? = null) : GLSurfaceView(ctx, attrs
     val _border = Border(0f, 0f, WORLD_WIDTH, WORLD_HEIGHT)
 ```
 
-![BorderTest01.gif](img/BorderTest01.gif) <!-- missing image: BorderTest01.gif -->
+![BorderTest01.gif](img/BorderTest01.gif)
 
 ```kotlin
 override fun onDrawFrame(unused: GL10) {

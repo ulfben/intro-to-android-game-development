@@ -10,11 +10,11 @@ Teaching materials from my course on game development for Android at Uppsala Uni
 
 Students learned the platform and game programming at the same time, by building games together with me. For each week I recorded process videos, coding the next step of the shared game on screen, and wrote articles explaining the concepts behind it. Students built the game alongside the videos, then extended it into their own game for an assessed assignment, choosing features from an achievement list.
 
-| Weeks | Shared game | Then, on their own |
-| --- | --- | --- |
-| 1–4 | [**Space Shooter**](spaceshooter/): activities and the lifecycle, a `SurfaceView` game loop on its own thread, entities, touch input, collision, sound, persistent high scores | [Assignment 1](assignments/1-space-shooter.md) |
-| 5–9 | [**Platformer**](platformer/): metric world coordinates, a tile-based level, a camera with culling, AABB collision response, an input abstraction, bitmap and sound management | [Assignment 2](assignments/2-platformer.md) |
-| (until 2021) | [**Asteroids**](asteroids/) in OpenGL ES 2.0: shaders, projection, generated vector meshes, a line-drawn font and polygon collision | [Assignment 3](assignments/3-asteroids.md) |
+| Weeks | Shared game | What it taught about Android | Then, on their own |
+| --- | --- | --- | --- |
+| 1–4 | [**Space Shooter**](spaceshooter/): a game loop, entities, simple physics, a scrolling star field, collision, a HUD, sound effects and high scores | An orientation to the whole platform: project structure, the manifest and resources, activities and their lifecycle, moving between activities with intents, layouts and views, a `SurfaceView` with its own game thread, drawing on a `Canvas`, touch events, `SoundPool` and `SharedPreferences` | [Assignment 1](assignments/1-space-shooter.md) |
+| 5–9 | [**Platformer**](platformer/): world units instead of pixels, a tile-based level, a camera with culling, AABB collision response, an input abstraction, asset and sound management | Working within a device's limits: memory-aware bitmap loading and pooling, `Matrix` transforms on the `Canvas`, immersive fullscreen and window insets, input from touch, physical controllers and the accelerometer, music with `MediaPlayer` | [Assignment 2](assignments/2-platformer.md) |
+| (until 2021) | [**Asteroids**](asteroids/): projection and camera matrices, generated vector meshes, a line-drawn font and polygon collision | Hardware-accelerated rendering: `GLSurfaceView` and its render thread, OpenGL ES 2.0, GLSL shaders, and native vertex buffers | [Assignment 3](assignments/3-asteroids.md) |
 
 The OpenGL module was the last three weeks of the course until 2021. It was then removed from the schedule, and its articles stayed online as optional bonus material.
 

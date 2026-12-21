@@ -40,5 +40,5 @@ The 2024 code was used unchanged in the 2024 and 2025 editions of the course.
 - Space Shooter ships: [Space Ships (side scroller)](https://opengameart.org/content/space-ships-side-scroller) by TheSource4Life (CC0 among other licences).
 - Space Shooter background: [C.E. Starfield 1](https://www.flickr.com/photos/galet09/15447326299) by galet09, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
 - Platformer sprites: [Platform pack](https://opengameart.org/content/platform-pack) by 1001.com, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
-<!-- TODO: source of spaceshooter/app/src/main/assets/crash.wav -->
+- Space Shooter crash sound: made with [bfxr](https://www.bfxr.net/).
 - The articles credit their own sources where they use them, including [LearnOpenGL](https://learnopengl.com/), W. Randolph Franklin's point-in-polygon test, Jeffrey Thompson's collision detection notes and Glenn Fiedler's [Fix Your Timestep!](https://gafferongames.com/post/fix_your_timestep/).

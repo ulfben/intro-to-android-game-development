@@ -2,9 +2,9 @@
 
 Teaching materials from my course on game development for Android at Uppsala University (Campus Gotland), taught from 2017 to 2025. The course is no longer offered. This repository keeps its final version for my own and my colleagues' reference.
 
-![A wireframe ship turning and thrusting between polygonal asteroids, steered with on-screen buttons](articles/opengl/img/5ab8523b-a26f-47f0-b7e8-2001955c1d95-1.gif)
+![A wireframe ship shooting at polygonal asteroids; asteroids that collide with something turn red](articles/opengl/img/collision01.gif)
 
-*From the OpenGL module: the ship turning and thrusting among generated asteroids, rendered with OpenGL ES 2.0.*
+*From the OpenGL module: the finished Asteroids game, with projectiles and collision detection. Entities turn red while they collide.*
 
 ## How the course worked
 

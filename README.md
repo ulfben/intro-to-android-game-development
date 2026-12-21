@@ -2,9 +2,9 @@
 
 Teaching materials from my course on game development for Android at Uppsala University (Campus Gotland), taught from 2017 to 2025. The course is no longer offered. This repository keeps its final version for my own and my colleagues' reference.
 
-![A rotating ship and polygonal asteroids, with collision hulls drawn in red](articles/opengl/img/collision11.gif)
+![A wireframe ship turning and thrusting between polygonal asteroids, steered with on-screen buttons](articles/opengl/img/5ab8523b-a26f-47f0-b7e8-2001955c1d95-1.gif)
 
-*From the OpenGL module: vertex-accurate collision detection between a rotating ship and generated asteroids.*
+*From the OpenGL module: the ship turning and thrusting among generated asteroids, rendered with OpenGL ES 2.0.*
 
 ## How the course worked
 

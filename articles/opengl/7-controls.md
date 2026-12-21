@@ -40,7 +40,6 @@ Let's start with creating a new **gamepad.xml** layout:
         android:layout_toStartOf="@+id/keypad_b" />
 </RelativeLayout>
 
-![](img/f48f4021-b2d7-433d-8ac8-7b6759c505c6.png)
 ```
 
 Don't forget to define `keypad_size`. I chose 48dp, and have created four buttons.

@@ -4,7 +4,7 @@ Teaching materials from my course on game development for Android at Uppsala Uni
 
 ![A wireframe ship shooting at polygonal asteroids; asteroids that collide with something turn red](articles/opengl/img/collision01.gif)
 
-*From the OpenGL module: the finished Asteroids game, with projectiles and collision detection. Entities turn red while they collide.*
+*From the OpenGL module: a simple Asteroids clone with vertex-accurate collision detection.*
 
 ## How the course worked
 

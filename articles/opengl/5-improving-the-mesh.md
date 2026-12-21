@@ -259,17 +259,19 @@ A word of advice: treat your meshes as constants after loading them. Apply all t
 
 For example, you can now be sneaky and condense the Border constructor even further - **generating** a 4-point polygon and rotating it to align the points with the screen corner:
 
-```java
-public class Border extends GLEntity {
-    public Border(final float x, final float y, final float worldWidth, final float worldHeight){
-        super();
-        _x = x;
-        _y = y;
+```kotlin
+class Border(x: Float, y: Float, worldWidth: Float, worldHeight: Float) :
+    GLEntity() {
+    init {
+        _x = x
+        _y = y
         _width = worldWidth-1.0f; //-1 so the border isn't obstructed by the screen edge
         _height = worldHeight-1.0f;
-        setColors(1f, 0f, 0f, 1f); //RED for visibility
-        _mesh = new Mesh(Mesh.generateLinePolygon(4, 10.0), GLES20.GL_LINES);
-        _mesh.rotateZ(45* Utils.TO_RAD);
+        setColors(1f, 0f, 0f, 1f) //RED for visibility
+        val points = 4
+        val radius = 10.0f
+        _mesh = Mesh(generateLinePolygon(points, radius), GLES20.GL_LINES)
+        _mesh.rotateZ(45.0f * TO_RAD); //rotate 45 degrees to align with the screen corners.
         _mesh.setWidthHeight(_width, _height); //will automatically normalize the mesh!
     }
 }

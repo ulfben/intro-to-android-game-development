@@ -33,10 +33,12 @@ The process videos are not included. This repository has the code the videos pro
 
 Each game folder is a separate Android Studio project. The commit history of `spaceshooter/` and `platformer/` follows the videos step by step: use the folder's *History* view on GitHub, or the step lists in each folder's README.
 
-The 2024 code was used unchanged in the 2024 and 2025 editions of the course. Earlier versions of the first two games, written in Java for the 2018 edition, are in [Android-Spaceshooter](https://github.com/ulfben/Android-Spaceshooter) and [PlatformerMK3](https://github.com/ulfben/PlatformerMK3).
+The 2024 code was used unchanged in the 2024 and 2025 editions of the course.
 
 ## Credits
 
-- Platformer sprites: [Kenney](https://kenney.nl/assets) <!-- TODO: link the exact asset pack -->
-- Space Shooter graphics and sound: [OpenGameArt](https://opengameart.org/) <!-- TODO: link the exact submissions and authors -->
+- Space Shooter ships: [Space Ships (side scroller)](https://opengameart.org/content/space-ships-side-scroller) by TheSource4Life (CC0 among other licences).
+- Space Shooter background: [C.E. Starfield 1](https://www.flickr.com/photos/galet09/15447326299) by galet09, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+- Platformer sprites: [Platform pack](https://opengameart.org/content/platform-pack) by 1001.com, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+<!-- TODO: source of spaceshooter/app/src/main/assets/crash.wav -->
 - The articles credit their own sources where they use them, including [LearnOpenGL](https://learnopengl.com/), W. Randolph Franklin's point-in-polygon test, Jeffrey Thompson's collision detection notes and Glenn Fiedler's [Fix Your Timestep!](https://gafferongames.com/post/fix_your_timestep/).

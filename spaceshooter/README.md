@@ -34,4 +34,6 @@ Each commit is one step of the process videos. The commit messages are the ones 
 
 ## Assets
 
-The ship, enemy and star field graphics and the crash sound are from [OpenGameArt](https://opengameart.org/). <!-- TODO: link the exact submissions and authors -->
+- Ships: [Space Ships (side scroller)](https://opengameart.org/content/space-ships-side-scroller) by TheSource4Life, released under CC0 among other licences.
+- Background (`starfield.jpg`): [C.E. Starfield 1](https://www.flickr.com/photos/galet09/15447326299) by galet09, licensed [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+<!-- TODO: source of assets/crash.wav -->

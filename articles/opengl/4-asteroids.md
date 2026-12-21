@@ -47,7 +47,7 @@ class Asteroid(x: Float, y: Float, points: Int) : GLEntity(){
 
 The third argument to this constructor - points - let you decide what type of polygon to generate. 3 points = triangle, 4 points = square, 5 points = pentagon etc. Create a list of Asteroids in Game, and pass different numbers for them, you should see something like this:
 
-![Asteroid01.gif](img/Asteroid01.gif) <!-- missing image: Asteroid01.gif -->
+![Asteroid01.gif](img/Asteroid01.gif)
 
 11 instances of Asteroids, with "points" ranging from 3-13. You see that the more points you add, the closer you get to a smooth circle. Also notice that the Ship's triangle appears up-side-down. Refer to the previous article ("Adding static entities") for a solution that allows you to flip a mesh over any axis.
 
@@ -160,7 +160,7 @@ private fun render() {
 }
 ```
 
-![Asteroid02.gif](img/Asteroid02.gif) <!-- missing image: Asteroid02.gif -->
+![Asteroid02.gif](img/Asteroid02.gif)
 
 ## BOUNDS AND WORLD-WRAPPING
 
@@ -369,4 +369,4 @@ fun setBottom(bottomEdgePosition: Float) {
 
 And finally, re-set the viewport and world dimensions, and enjoy the show. :)
 
-![Asteroid05.gif](img/Asteroid05.gif) <!-- missing image: Asteroid05.gif -->
+![Asteroid05.gif](img/Asteroid05.gif)

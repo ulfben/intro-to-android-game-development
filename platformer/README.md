@@ -33,4 +33,4 @@ The [input articles](../articles/input/) continue from step 15 with a joystick, 
 
 ## Assets
 
-The sprites are from [Kenney](https://kenney.nl/assets). <!-- TODO: link the exact asset pack -->
+The sprites are from the [Platform pack](https://opengameart.org/content/platform-pack) by 1001.com, licensed [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).

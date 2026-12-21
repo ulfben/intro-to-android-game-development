@@ -1,6 +1,6 @@
 # Introduction to Game Development for Android
 
-Teaching materials from my course on game development for Android at Uppsala University (Campus Gotland), taught from 2017 to 2025. The course is no longer offered. This repository keeps its final version for my own and my colleagues' reference.
+Teaching materials from my online course on game development for Android at Uppsala University (Campus Gotland), taught from 2017 to 2025. The course is no longer offered. This repository keeps its final version for my own and my colleagues' reference.
 
 ![A wireframe ship shooting at polygonal asteroids; asteroids that collide with something turn red](articles/opengl/img/collision01.gif)
 

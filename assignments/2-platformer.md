@@ -167,10 +167,10 @@ Add a short **“Use of AI Tools”** section in your readme (see above). This h
 
 ## **RECOMMENDED READINGS:**
 
-- - [Tile-based video game](https://en.wikipedia.org/wiki/Tile-based_video_game)
-  - [The guide to implementing 2D platformers](http://higherorderfun.com/blog/2012/05/20/the-guide-to-implementing-2d-platformers/)
-  - Mechanically Speaking: Jumping in 2D (video)
-  - How Cameras in Side-Scrollers Work (video)
-  - [Scroll Back: The Theory and Practice of Cameras in Side-Scrollers](http://www.gamasutra.com/blogs/ItayKeren/20150511/243083/Scroll_Back_The_Theory_and_Practice_of_Cameras_in_SideScrollers.php)
-  - 50 Game Camera Mistakes - and how to fix them (video)
-  - [Deconstruction of Sonic The Hedgehogs jump-physics](http://info.sonicretro.org/SPG:Jumping)
+- [Tile-based video game](https://en.wikipedia.org/wiki/Tile-based_video_game)
+- [The guide to implementing 2D platformers](http://higherorderfun.com/blog/2012/05/20/the-guide-to-implementing-2d-platformers/)
+- [Mechanically Speaking: Jumping in 2D](https://youtu.be/yuRRPT-Isp4) (video)
+- [How Cameras in Side-Scrollers Work](https://youtu.be/pdvCO97jOQk) (video)
+- [Scroll Back: The Theory and Practice of Cameras in Side-Scrollers](http://www.gamasutra.com/blogs/ItayKeren/20150511/243083/Scroll_Back_The_Theory_and_Practice_of_Cameras_in_SideScrollers.php)
+- [50 Game Camera Mistakes - and how to fix them](https://youtu.be/C7307qRmlMI) (video)
+- [Deconstruction of Sonic The Hedgehogs jump-physics](http://info.sonicretro.org/SPG:Jumping)

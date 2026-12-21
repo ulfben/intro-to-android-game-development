@@ -1,0 +1,8 @@
+# Android Studio and Gradle output, for every project in this repository
+.idea/
+*.iml
+.gradle/
+build/
+local.properties
+captures/
+.DS_Store
